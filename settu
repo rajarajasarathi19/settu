@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Farmer Land</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #e6ffe6;
+            text-align: center;
+        }
+        header {
+            background-color: green;
+            color: white;
+            padding: 15px;
+        }
+        section {
+            margin: 20px;
+            padding: 15px;
+            background-color: #ffffff;
+            border-radius: 10px;
+        }
+        footer {
+            background-color: green;
+            color: white;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Welcome to Farmer Land</h1>
+    <p>Fresh crops directly from the farm</p>
+</header>
+
+<section>
+    <h2>Our Crops</h2>
+    <ul>
+        <li>Rice</li>
+        <li>Wheat</li>
+        <li>Sugarcane</li>
+        <li>Vegetables</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Farm Animals</h2>
+    <ul>
+        <li>Cow</li>
+        <li>Goat</li>
+        <li>Chicken</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Contact Farmer</h2>
+    <p>Email: farmerland@example.com</p>
+    <p>Phone: +91 9876543210</p>
+</section>
+
+<footer>
+    <p>© 2026 Farmer Land</p>
+</footer>
+
+</body>
+</html>
